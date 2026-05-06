@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GigGuard DAO | Income Protection for India's Gig Economy</title>
+    <meta name="description" content="A Web3-based micro-insurance platform providing income protection and safety nets for gig workers and freelancers in India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph ph-shield-check"></i>
+                <span>GigGuard</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#problem">The Problem</a></li>
+                <li><a href="#solution">Solution</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#coverage">Coverage</a></li>
+            </ul>
+            <div class="nav-actions" style="display: flex; gap: 15px; align-items: center;">
+                <a href="login.html" style="font-weight: 600; color: var(--text-main); transition: color 0.3s ease;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-main)'">Log In</a>
+                <button class="btn btn-primary" id="connectWalletBtn" style="padding: 0.6rem 1.25rem;">Connect Wallet</button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-blob"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">Built on Polygon <i class="ph ph-polygon"></i></div>
+                <h1 class="hero-title">Income Protection for India’s <span class="gradient-text">Gig Economy</span></h1>
+                <p class="hero-subtitle">Decentralized micro-insurance that gives you the financial safety net you deserve. Affordable, transparent, and community-owned.</p>
+                <div class="hero-cta">
+                    <a href="login.html" class="btn btn-primary">Join Now</a>
+                    <a href="#solution" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-val">₹10</span>
+                        <span class="stat-label">Micro-premiums</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val">100%</span>
+                        <span class="stat-label">On-chain Payouts</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/images/hero-illustration.png" alt="Gig Workers protected by a digital shield" class="hero-img floating">
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem section-padding" id="problem">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The Reality of Gig Work in India</h2>
+                <p>Millions drive our economy, but face daily uncertainties with zero safety nets.</p>
+            </div>
+            <div class="grid-3 problem-grid">
+                <div class="problem-card">
+                    <div class="icon-box warning">
+                        <i class="ph-fill ph-warning-circle"></i>
+                    </div>
+                    <h3>No Safety Net</h3>
+                    <p>Accidents, illnesses, or sudden platform bans leave gig workers with zero income and mounting bills.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box warning">
+                        <i class="ph-fill ph-chart-line-down"></i>
+                    </div>
+                    <h3>Irregular Income</h3>
+                    <p>Freelancers and gig workers face fluctuating incomes, making long-term financial planning nearly impossible.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box warning">
+                        <i class="ph-fill ph-file-x"></i>
+                    </div>
+                    <h3>Traditional Insurance Fails</h3>
+                    <p>High premiums, complex paperwork, and delayed claims make traditional insurance inaccessible for daily earners.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution section-padding bg-light" id="solution">
+        <div class="container">
+            <div class="solution-container">
+                <div class="solution-visual">
+                    <div class="glass-card">
+                        <i class="ph-duotone ph-cube-transparent" style="font-size: 48px; color: var(--primary);"></i>
+                        <h3>Web3 Powered</h3>
+                        <p>Smart contracts ensure trustless, instant operations without intermediaries.</p>
+                    </div>
+                    <div class="glass-card offset">
+                        <i class="ph-duotone ph-users-three" style="font-size: 48px; color: var(--secondary);"></i>
+                        <h3>Community Owned</h3>
+                        <p>A DAO where members vote on claims and govern the treasury together.</p>
+                    </div>
+                </div>
+                <div class="solution-content">
+                    <h2>Introducing <span class="gradient-text">GigGuard DAO</span></h2>
+                    <p>A decentralized micro-insurance protocol built specifically for the needs of modern gig workers and freelancers.</p>
+                    <ul class="check-list">
+                        <li><i class="ph-fill ph-check-circle"></i> <span><strong>Pay-per-gig coverage:</strong> Only pay when you work.</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span><strong>Parametric payouts:</strong> Automated claims via smart contracts.</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span><strong>Shared treasury:</strong> Yield generated on premiums is distributed back to the community.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why GigGuard is Different</h2>
+                <p>Designed for flexibility, built on transparency.</p>
+            </div>
+            <div class="grid-4 features-grid">
+                <div class="feature-card">
+                    <i class="ph-duotone ph-coins"></i>
+                    <h4>Micro-Premiums</h4>
+                    <p>Pay as little as ₹10 per gig or ride. No heavy annual commitments.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="ph-duotone ph-shield-plus"></i>
+                    <h4>Custom Coverage</h4>
+                    <p>Accidents, hospitalization, or income loss—choose what you need.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="ph-duotone ph-bank"></i>
+                    <h4>DAO Governance</h4>
+                    <p>Hold $GUARD tokens to vote on protocol upgrades and disputed claims.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="ph-duotone ph-magnifying-glass"></i>
+                    <h4>On-Chain Transparency</h4>
+                    <p>Every premium, treasury balance, and payout is verifiable on Polygon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works section-padding bg-dark text-white" id="how-it-works">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>How It Works</h2>
+                <p>From joining to payout, the process is seamless and entirely on-chain.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="ph-fill ph-user-plus"></i></div>
+                    <div class="step-content">
+                        <h4>1. Join the DAO</h4>
+                        <p>Connect your wallet and verify your gig worker identity via ZK-proofs or partner APIs.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="ph-fill ph-wallet"></i></div>
+                    <div class="step-content">
+                        <h4>2. Pay Micro-Premium</h4>
+                        <p>Fund your coverage with stablecoins (USDC/USDT). Receive an NFT representing your active policy.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="ph-fill ph-megaphone"></i></div>
+                    <div class="step-content">
+                        <h4>3. Raise a Claim</h4>
+                        <p>In case of an incident, submit proof (medical bill, platform screenshot) to the smart contract.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="ph-fill ph-lightning"></i></div>
+                    <div class="step-content">
+                        <h4>4. DAO Vote & Payout</h4>
+                        <p>Claims are instantly processed via oracle data, or voted on by the DAO for edge cases. Funds are sent directly to your wallet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Details Section -->
+    <section class="coverage section-padding" id="coverage">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Tailored Coverage Plans</h2>
+            </div>
+            <div class="coverage-cards">
+                <div class="coverage-card">
+                    <div class="card-header bg-gradient-1">
+                        <i class="ph-duotone ph-moped"></i>
+                        <h3>For Delivery & Ride Workers</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><i class="ph-bold ph-check"></i> On-job Accident Coverage</li>
+                            <li><i class="ph-bold ph-check"></i> Hospitalization Cash Allowance</li>
+                            <li><i class="ph-bold ph-check"></i> Vehicle Breakdown Assistance</li>
+                            <li><i class="ph-bold ph-check"></i> Unjustified Platform Ban Support</li>
+                        </ul>
+                        <div class="price">From <strong>₹10</strong> / day</div>
+                        <button class="btn btn-outline w-100">Select Plan</button>
+                    </div>
+                </div>
+                <div class="coverage-card">
+                    <div class="card-header bg-gradient-2">
+                        <i class="ph-duotone ph-laptop"></i>
+                        <h3>For Digital Freelancers</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><i class="ph-bold ph-check"></i> Delayed Client Payment Protection</li>
+                            <li><i class="ph-bold ph-check"></i> Sudden Project Cancellation</li>
+                            <li><i class="ph-bold ph-check"></i> Health & Wellness Fund</li>
+                            <li><i class="ph-bold ph-check"></i> Equipment Damage Cover</li>
+                        </ul>
+                        <div class="price">From <strong>₹500</strong> / month</div>
+                        <button class="btn btn-outline w-100">Select Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-padding">
+        <div class="container">
+            <div class="cta-box glass-panel">
+                <h2>Secure Your Future Today</h2>
+                <p>Join thousands of gig workers building a resilient financial future with GigGuard DAO.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg" style="background-color: white; color: var(--primary);">Launch App</button>
+                    <button class="btn btn-secondary btn-lg" style="background: transparent; border: 1px solid white; color: white;">Read the Docs</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="ph-fill ph-shield-check"></i>
+                        <span>GigGuard</span>
+                    </a>
+                    <p>Decentralized income protection for the modern workforce.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-discord-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-github-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Protocol</h4>
+                    <ul>
+                        <li><a href="#">Governance</a></li>
+                        <li><a href="#">Treasury</a></li>
+                        <li><a href="#">Smart Contracts</a></li>
+                        <li><a href="#">Whitepaper</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">Forum</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Bug Bounty</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                        <li><a href="#">Media</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GigGuard DAO. All rights reserved.</p>
+                <div class="built-on">
+                    <span>Built on</span>
+                    <i class="ph-fill ph-polygon" style="color: #8247e5; margin-left: 5px; font-size: 1.2rem;"></i> <span style="margin-left: 4px;">Polygon</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
